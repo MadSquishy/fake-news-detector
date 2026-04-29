@@ -1,0 +1,43 @@
+# Fake News Detection - Akhil Doddapaneni
+Data from Kaggle: https://www.kaggle.com/datasets/emineyetm/fake-news-detection-datasets
+
+Welcome to the fake news detection program. The goal of this program is to detect news stories that are highly
+reliant on opinions over objective reporting.
+
+To make sure you have the correct python environment, install the packages listed in "requirements.txt"
+Run the command "pip install -r requirements.txt" , ensure that the pip command is in the correct path
+
+This will install all required libraries.
+
+To ensure that the algorithm works or run an inference, please only run "FakeNewsDet.py"
+
+if you would like to use a shorter or longer dataset , go to "Training.py" and change the training_limit variable.
+training_limit base is 3000.
+
+If model files are not present or want to retrain with a different data set, please run "Training.py" first.
+There are 3 model files : "logReg.pickle" , "naiveBayes.pickle" , "Tfidf.pickle"
+
+Once "FakeNewsDet.py" has begun to run, it will repeatedly present a prompt.
+To get the verdict of your chosen news article , simply copy and paste the text into the prompt, and hit enter.
+
+PLEASE ENSURE THAT THE TEXT PROVIDED IS ALL IN ONE LINE.
+
+To exit type "exit" as prompt text.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
